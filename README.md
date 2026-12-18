@@ -1,2 +1,2 @@
-# CodeAlpha_Chatbox
-Python Basic Chatbox - CodeAlpha Internship Project 
+# CodeAlpha_Chatbot
+Python Basic Chatbot - CodeAlpha Internship Project 
